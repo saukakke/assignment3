@@ -1,0 +1,29 @@
+### Get all todos
+GET http://localhost:3000/todos
+
+### Get active todos (bonus)
+GET http://localhost:3000/todos/active
+
+### Get single todo
+GET http://localhost:3000/todos/1
+
+### Create todo
+POST http://localhost:3000/todos
+Content-Type: application/json
+
+{ "task": "Submit assignment" }
+
+### Create todo without task (expect 400)
+POST http://localhost:3000/todos
+Content-Type: application/json
+
+{}
+
+### Update todo
+PUT http://localhost:3000/todos/2
+Content-Type: application/json
+
+{ "completed": true }
+
+### Delete todo
+DELETE http://localhost:3000/todos/1
